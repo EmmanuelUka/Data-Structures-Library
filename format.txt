@@ -1,0 +1,35 @@
+/DSA_Library/
+│
+├── include/                        # Header files (.h or .hpp)
+│   ├── LinkedList.hpp
+│   ├── BinaryTree.hpp
+│   ├── Heap.hpp
+│   ├── HashMap.hpp
+│   ├── Graph.hpp
+│   └── Algorithms/                # Subfolder for sorting/searching/etc.
+│       ├── Sorting.hpp
+│       ├── Searching.hpp
+│       └── DynamicProgramming.hpp
+│
+├── src/                            # Source files (.cpp)
+│   ├── LinkedList.cpp
+│   ├── BinaryTree.cpp
+│   ├── Heap.cpp
+│   ├── HashMap.cpp
+│   ├── Graph.cpp
+│   └── Algorithms/
+│       ├── Sorting.cpp
+│       ├── Searching.cpp
+│       └── DynamicProgramming.cpp
+│
+├── tests/                          # Unit tests
+│   ├── test_LinkedList.cpp
+│   ├── test_Sorting.cpp
+│   └── ...
+│
+├── benchmarks/                     # Performance tests
+│   └── benchmark_Sorting.cpp
+│
+├── CMakeLists.txt / Makefile       # Build system
+├── README.md                       # Project overview
+└── main.cpp                        # Example usage or CLI for the library
